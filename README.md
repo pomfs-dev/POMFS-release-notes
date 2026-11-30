@@ -27,7 +27,7 @@ Codex 전체 누적 토큰량입니다. 이 값은 실시간 대시보드가 아
 <table>
   <tr>
     <th align="left">Snapshot</th>
-    <td>2026-11-29 10:00 KST</td>
+    <td>2026-11-30 10:00 KST</td>
   </tr>
   <tr>
     <th align="left">Last activity</th>
@@ -89,11 +89,11 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
 <table>
   <tr>
     <th align="left">Snapshot</th>
-    <td>2026-11-29 10:00 KST</td>
+    <td>2026-11-30 10:00 KST</td>
   </tr>
   <tr>
     <th align="left">Last activity</th>
-    <td>2026-11-29 09:53 KST</td>
+    <td>2026-11-30 09:49 KST</td>
   </tr>
   <tr>
     <th align="left">Scope</th>
@@ -101,43 +101,43 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
   </tr>
   <tr>
     <th align="left">Session files</th>
-    <td>8,276 files</td>
+    <td>8,278 files</td>
   </tr>
   <tr>
     <th align="left">Assistant messages</th>
-    <td>269,728 messages</td>
+    <td>271,000 messages</td>
   </tr>
   <tr>
     <th align="left">Cumulative total</th>
-    <td><strong>82,844,852,176 tokens</strong></td>
+    <td><strong>83,890,158,932 tokens</strong></td>
   </tr>
   <tr>
     <th align="left">Input</th>
-    <td>85,767,595 tokens</td>
+    <td>85,777,555 tokens</td>
   </tr>
   <tr>
     <th align="left">Cache creation</th>
-    <td>2,120,029,145 tokens</td>
+    <td>2,138,039,167 tokens</td>
   </tr>
   <tr>
     <th align="left">Cache read</th>
-    <td>80,219,813,448 tokens</td>
+    <td>81,242,898,380 tokens</td>
   </tr>
   <tr>
     <th align="left">Output</th>
-    <td>419,241,988 tokens</td>
+    <td>423,443,830 tokens</td>
   </tr>
   <tr>
     <th align="left">Weekly 7d</th>
-    <td>9,179,783,666 tokens</td>
+    <td>9,723,662,360 tokens</td>
   </tr>
   <tr>
     <th align="left">Monthly 30d</th>
-    <td>24,208,316,344 tokens</td>
+    <td>25,150,706,286 tokens</td>
   </tr>
   <tr>
     <th align="left">Daily avg</th>
-    <td>806,943,878 tokens/day (Monthly 30d ÷ 30)</td>
+    <td>838,356,876 tokens/day (Monthly 30d ÷ 30)</td>
   </tr>
 </table>
 
@@ -151,17 +151,17 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
   </tr>
   <tr>
     <td>대화 세션</td>
-    <td align="right">73,117,953,302</td>
-    <td align="right">7,536,412,053</td>
-    <td align="right">19,921,078,364</td>
-    <td align="right">664,035,945</td>
+    <td align="right">73,778,591,681</td>
+    <td align="right">7,736,159,651</td>
+    <td align="right">20,479,041,792</td>
+    <td align="right">682,634,726</td>
   </tr>
   <tr>
     <td>자동화 레인</td>
-    <td align="right">9,654,524,501</td>
-    <td align="right">1,643,371,613</td>
-    <td align="right">4,287,237,980</td>
-    <td align="right">142,907,932</td>
+    <td align="right">10,039,192,878</td>
+    <td align="right">1,987,502,709</td>
+    <td align="right">4,671,664,494</td>
+    <td align="right">155,722,149</td>
   </tr>
   <tr>
     <td>콘솔 API(Claude Code 키)</td>
@@ -181,7 +181,7 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
     <th align="right">Percent</th>
   </tr>
   <tr>
-    <td>82,850,000,000 tokens</td>
+    <td>83,900,000,000 tokens</td>
     <td><code>████████████████████</code></td>
     <td align="right">100.0%</td>
   </tr>
@@ -191,6 +191,8 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
 
 | Date | Version | Component | Summary |
 |---|---|---|---|
+| 2026-11-30 | [r1.56.195](releases/2026-11-30_r1.56.195_web_search-video-posts-fix.md) | Web | 검색 결과에서 영상이 포함된 게시물이 빠지지 않고 표시되도록 수정했습니다. |
+| 2026-11-30 | [r1.56.194](releases/2026-11-30_r1.56.194_web_venue-owner-profile-fix.md) | Web | 공연장 주인을 눌렀을 때 프로필 화면이 정상적으로 열리도록 개선했습니다. |
 | 2026-11-27 | [r1.56.193](releases/2026-11-27_r1.56.193_web_home-hero-youtube-alerts-and-security.md) | Web | 홈 화면의 영상 표시와 새 영상 알림을 정리하고 보안을 강화했습니다. |
 | 2026-11-24 | [r1.56.192](releases/2026-11-24_r1.56.192_web_posting-security-hardening.md) | Web | 공연 및 피드 글을 작성하고 수정하는 과정의 보안을 강화했습니다. |
 | 2026-11-10 | [r1.56.191](releases/2026-11-10_r1.56.191_web_service-stability-and-experience-improvements.md) | Web | 앱 전반의 화면 사용성과 서비스 안정성을 개선했습니다. |
@@ -568,6 +570,8 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
 
 | Date | Version | Summary |
 |---|---|---|
+| 2026-11-30 | [r1.56.195](releases/2026-11-30_r1.56.195_web_search-video-posts-fix.md) | 검색 결과에서 영상이 포함된 게시물이 빠지지 않고 표시되도록 수정했습니다. |
+| 2026-11-30 | [r1.56.194](releases/2026-11-30_r1.56.194_web_venue-owner-profile-fix.md) | 공연장 주인을 눌렀을 때 프로필 화면이 정상적으로 열리도록 개선했습니다. |
 | 2026-11-27 | [r1.56.193](releases/2026-11-27_r1.56.193_web_home-hero-youtube-alerts-and-security.md) | 홈 화면의 영상 표시와 새 영상 알림을 정리하고 보안을 강화했습니다. |
 | 2026-11-24 | [r1.56.192](releases/2026-11-24_r1.56.192_web_posting-security-hardening.md) | 공연 및 피드 글을 작성하고 수정하는 과정의 보안을 강화했습니다. |
 | 2026-11-10 | [r1.56.191](releases/2026-11-10_r1.56.191_web_service-stability-and-experience-improvements.md) | 앱 전반의 화면 사용성과 서비스 안정성을 개선했습니다. |
