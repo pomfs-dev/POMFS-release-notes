@@ -27,7 +27,7 @@ Codex 전체 누적 토큰량입니다. 이 값은 실시간 대시보드가 아
 <table>
   <tr>
     <th align="left">Snapshot</th>
-    <td>2026-12-01 10:00 KST</td>
+    <td>2026-12-02 10:00 KST</td>
   </tr>
   <tr>
     <th align="left">Last activity</th>
@@ -89,11 +89,11 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
 <table>
   <tr>
     <th align="left">Snapshot</th>
-    <td>2026-12-01 10:00 KST</td>
+    <td>2026-12-02 10:00 KST</td>
   </tr>
   <tr>
     <th align="left">Last activity</th>
-    <td>2026-12-01 09:56 KST</td>
+    <td>2026-12-02 09:49 KST</td>
   </tr>
   <tr>
     <th align="left">Scope</th>
@@ -101,43 +101,43 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
   </tr>
   <tr>
     <th align="left">Session files</th>
-    <td>8,280 files</td>
+    <td>8,283 files</td>
   </tr>
   <tr>
     <th align="left">Assistant messages</th>
-    <td>272,502 messages</td>
+    <td>273,840 messages</td>
   </tr>
   <tr>
     <th align="left">Cumulative total</th>
-    <td><strong>84,759,383,526 tokens</strong></td>
+    <td><strong>85,658,741,766 tokens</strong></td>
   </tr>
   <tr>
     <th align="left">Input</th>
-    <td>85,787,187 tokens</td>
+    <td>85,795,285 tokens</td>
   </tr>
   <tr>
     <th align="left">Cache creation</th>
-    <td>2,154,360,631 tokens</td>
+    <td>2,167,064,870 tokens</td>
   </tr>
   <tr>
     <th align="left">Cache read</th>
-    <td>82,092,411,466 tokens</td>
+    <td>82,975,270,276 tokens</td>
   </tr>
   <tr>
     <th align="left">Output</th>
-    <td>426,824,242 tokens</td>
+    <td>430,611,335 tokens</td>
   </tr>
   <tr>
     <th align="left">Weekly 7d</th>
-    <td>10,051,065,377 tokens</td>
+    <td>9,645,752,420 tokens</td>
   </tr>
   <tr>
     <th align="left">Monthly 30d</th>
-    <td>25,797,899,253 tokens</td>
+    <td>26,392,521,609 tokens</td>
   </tr>
   <tr>
     <th align="left">Daily avg</th>
-    <td>859,929,975 tokens/day (Monthly 30d ÷ 30)</td>
+    <td>879,750,720 tokens/day (Monthly 30d ÷ 30)</td>
   </tr>
 </table>
 
@@ -151,17 +151,17 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
   </tr>
   <tr>
     <td>대화 세션</td>
-    <td align="right">74,337,235,883</td>
-    <td align="right">7,860,438,430</td>
-    <td align="right">20,815,958,032</td>
-    <td align="right">693,865,267</td>
+    <td align="right">74,944,086,798</td>
+    <td align="right">7,331,694,036</td>
+    <td align="right">21,124,831,757</td>
+    <td align="right">704,161,058</td>
   </tr>
   <tr>
     <td>자동화 레인</td>
-    <td align="right">10,349,773,270</td>
-    <td align="right">2,190,626,947</td>
-    <td align="right">4,981,941,221</td>
-    <td align="right">166,064,707</td>
+    <td align="right">10,642,280,595</td>
+    <td align="right">2,314,058,384</td>
+    <td align="right">5,267,689,852</td>
+    <td align="right">175,589,661</td>
   </tr>
   <tr>
     <td>콘솔 API(Claude Code 키)</td>
@@ -181,7 +181,7 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
     <th align="right">Percent</th>
   </tr>
   <tr>
-    <td>84,800,000,000 tokens</td>
+    <td>85,700,000,000 tokens</td>
     <td><code>████████████████████</code></td>
     <td align="right">100.0%</td>
   </tr>
@@ -191,6 +191,11 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
 
 | Date | Version | Component | Summary |
 |---|---|---|---|
+| 2026-12-02 | [r1.56.200](releases/2026-12-02_r1.56.200_web_refund-deadline-timezone.md) | Web | 환불 마감 시각이 공연장이 있는 지역의 시간대로 계산됩니다. |
+| 2026-12-02 | [r1.56.199](releases/2026-12-02_r1.56.199_web_settlement-payout-date-display.md) | Web | 정산 화면에서 다음 지급 예정일과 지급 보류 표시가 실제 지급 기준에 맞게 보입니다. |
+| 2026-12-02 | [r1.56.198](releases/2026-12-02_r1.56.198_web_signup-instagram-and-post-guidance.md) | Web | 가입 첫 단계에서 인스타그램 아이디를 고를 수 있고, 게시와 계좌 연결 실패 시 이유를 안내합니다. |
+| 2026-12-02 | [r1.56.197](releases/2026-12-02_r1.56.197_web_profile-photo-original-and-genre-name.md) | Web | 프로필 사진이 원본 비율로 더 자연스럽게 보이고, 장르 이름이 정리되었습니다. |
+| 2026-12-02 | [r1.56.196](releases/2026-12-02_r1.56.196_web_mixcloud-artist-application.md) | Web | 아티스트 등급 신청과 공연 카드 링크에서 Mixcloud를 사용할 수 있습니다. |
 | 2026-11-30 | [r1.56.195](releases/2026-11-30_r1.56.195_web_search-video-posts-fix.md) | Web | 검색 결과에서 영상이 포함된 게시물이 빠지지 않고 표시되도록 수정했습니다. |
 | 2026-11-30 | [r1.56.194](releases/2026-11-30_r1.56.194_web_venue-owner-profile-fix.md) | Web | 공연장 주인을 눌렀을 때 프로필 화면이 정상적으로 열리도록 개선했습니다. |
 | 2026-11-27 | [r1.56.193](releases/2026-11-27_r1.56.193_web_home-hero-youtube-alerts-and-security.md) | Web | 홈 화면의 영상 표시와 새 영상 알림을 정리하고 보안을 강화했습니다. |
@@ -570,6 +575,11 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
 
 | Date | Version | Summary |
 |---|---|---|
+| 2026-12-02 | [r1.56.200](releases/2026-12-02_r1.56.200_web_refund-deadline-timezone.md) | 환불 마감 시각이 공연장이 있는 지역의 시간대로 계산됩니다. |
+| 2026-12-02 | [r1.56.199](releases/2026-12-02_r1.56.199_web_settlement-payout-date-display.md) | 정산 화면에서 다음 지급 예정일과 지급 보류 표시가 실제 지급 기준에 맞게 보입니다. |
+| 2026-12-02 | [r1.56.198](releases/2026-12-02_r1.56.198_web_signup-instagram-and-post-guidance.md) | 가입 첫 단계에서 인스타그램 아이디를 고를 수 있고, 게시와 계좌 연결 실패 시 이유를 안내합니다. |
+| 2026-12-02 | [r1.56.197](releases/2026-12-02_r1.56.197_web_profile-photo-original-and-genre-name.md) | 프로필 사진이 원본 비율로 더 자연스럽게 보이고, 장르 이름이 정리되었습니다. |
+| 2026-12-02 | [r1.56.196](releases/2026-12-02_r1.56.196_web_mixcloud-artist-application.md) | 아티스트 등급 신청과 공연 카드 링크에서 Mixcloud를 사용할 수 있습니다. |
 | 2026-11-30 | [r1.56.195](releases/2026-11-30_r1.56.195_web_search-video-posts-fix.md) | 검색 결과에서 영상이 포함된 게시물이 빠지지 않고 표시되도록 수정했습니다. |
 | 2026-11-30 | [r1.56.194](releases/2026-11-30_r1.56.194_web_venue-owner-profile-fix.md) | 공연장 주인을 눌렀을 때 프로필 화면이 정상적으로 열리도록 개선했습니다. |
 | 2026-11-27 | [r1.56.193](releases/2026-11-27_r1.56.193_web_home-hero-youtube-alerts-and-security.md) | 홈 화면의 영상 표시와 새 영상 알림을 정리하고 보안을 강화했습니다. |
