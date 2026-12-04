@@ -27,7 +27,7 @@ Codex 전체 누적 토큰량입니다. 이 값은 실시간 대시보드가 아
 <table>
   <tr>
     <th align="left">Snapshot</th>
-    <td>2026-12-03 10:00 KST</td>
+    <td>2026-12-04 10:00 KST</td>
   </tr>
   <tr>
     <th align="left">Last activity</th>
@@ -89,11 +89,11 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
 <table>
   <tr>
     <th align="left">Snapshot</th>
-    <td>2026-12-03 10:00 KST</td>
+    <td>2026-12-04 10:00 KST</td>
   </tr>
   <tr>
     <th align="left">Last activity</th>
-    <td>2026-12-03 09:22 KST</td>
+    <td>2026-12-04 09:55 KST</td>
   </tr>
   <tr>
     <th align="left">Scope</th>
@@ -101,43 +101,43 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
   </tr>
   <tr>
     <th align="left">Session files</th>
-    <td>8,289 files</td>
+    <td>8,333 files</td>
   </tr>
   <tr>
     <th align="left">Assistant messages</th>
-    <td>275,417 messages</td>
+    <td>278,544 messages</td>
   </tr>
   <tr>
     <th align="left">Cumulative total</th>
-    <td><strong>86,742,217,944 tokens</strong></td>
+    <td><strong>88,048,300,941 tokens</strong></td>
   </tr>
   <tr>
     <th align="left">Input</th>
-    <td>85,803,916 tokens</td>
+    <td>85,813,883 tokens</td>
   </tr>
   <tr>
     <th align="left">Cache creation</th>
-    <td>2,184,711,934 tokens</td>
+    <td>2,209,780,746 tokens</td>
   </tr>
   <tr>
     <th align="left">Cache read</th>
-    <td>84,037,532,604 tokens</td>
+    <td>85,315,361,408 tokens</td>
   </tr>
   <tr>
     <th align="left">Output</th>
-    <td>434,169,490 tokens</td>
+    <td>437,344,904 tokens</td>
   </tr>
   <tr>
     <th align="left">Weekly 7d</th>
-    <td>8,414,944,592 tokens</td>
+    <td>8,323,936,777 tokens</td>
   </tr>
   <tr>
     <th align="left">Monthly 30d</th>
-    <td>26,490,101,790 tokens</td>
+    <td>27,578,253,796 tokens</td>
   </tr>
   <tr>
     <th align="left">Daily avg</th>
-    <td>883,003,393 tokens/day (Monthly 30d ÷ 30)</td>
+    <td>919,275,126 tokens/day (Monthly 30d ÷ 30)</td>
   </tr>
 </table>
 
@@ -151,17 +151,17 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
   </tr>
   <tr>
     <td>대화 세션</td>
-    <td align="right">75,758,085,914</td>
-    <td align="right">5,967,338,877</td>
-    <td align="right">20,969,149,010</td>
-    <td align="right">698,971,633</td>
+    <td align="right">76,904,383,829</td>
+    <td align="right">5,921,518,838</td>
+    <td align="right">21,897,755,271</td>
+    <td align="right">729,925,175</td>
   </tr>
   <tr>
     <td>자동화 레인</td>
-    <td align="right">10,911,757,657</td>
-    <td align="right">2,447,605,715</td>
-    <td align="right">5,520,952,780</td>
-    <td align="right">184,031,759</td>
+    <td align="right">11,071,542,739</td>
+    <td align="right">2,402,417,939</td>
+    <td align="right">5,680,498,525</td>
+    <td align="right">189,349,950</td>
   </tr>
   <tr>
     <td>콘솔 API(Claude Code 키)</td>
@@ -181,7 +181,7 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
     <th align="right">Percent</th>
   </tr>
   <tr>
-    <td>86,750,000,000 tokens</td>
+    <td>88,050,000,000 tokens</td>
     <td><code>████████████████████</code></td>
     <td align="right">100.0%</td>
   </tr>
@@ -191,6 +191,7 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
 
 | Date | Version | Component | Summary |
 |---|---|---|---|
+| 2026-12-04 | [r1.56.201](releases/2026-12-04_r1.56.201_web_faster-discover-loading.md) | Web | 발견 화면이 더 빠르게 열리도록 불러오는 방식을 개선했습니다. |
 | 2026-12-02 | [r1.56.200](releases/2026-12-02_r1.56.200_web_refund-deadline-timezone.md) | Web | 환불 마감 시각이 공연장이 있는 지역의 시간대로 계산됩니다. |
 | 2026-12-02 | [r1.56.199](releases/2026-12-02_r1.56.199_web_settlement-payout-date-display.md) | Web | 정산 화면에서 다음 지급 예정일과 지급 보류 표시가 실제 지급 기준에 맞게 보입니다. |
 | 2026-12-02 | [r1.56.198](releases/2026-12-02_r1.56.198_web_signup-instagram-and-post-guidance.md) | Web | 가입 첫 단계에서 인스타그램 아이디를 고를 수 있고, 게시와 계좌 연결 실패 시 이유를 안내합니다. |
@@ -575,6 +576,7 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
 
 | Date | Version | Summary |
 |---|---|---|
+| 2026-12-04 | [r1.56.201](releases/2026-12-04_r1.56.201_web_faster-discover-loading.md) | 발견 화면이 더 빠르게 열리도록 불러오는 방식을 개선했습니다. |
 | 2026-12-02 | [r1.56.200](releases/2026-12-02_r1.56.200_web_refund-deadline-timezone.md) | 환불 마감 시각이 공연장이 있는 지역의 시간대로 계산됩니다. |
 | 2026-12-02 | [r1.56.199](releases/2026-12-02_r1.56.199_web_settlement-payout-date-display.md) | 정산 화면에서 다음 지급 예정일과 지급 보류 표시가 실제 지급 기준에 맞게 보입니다. |
 | 2026-12-02 | [r1.56.198](releases/2026-12-02_r1.56.198_web_signup-instagram-and-post-guidance.md) | 가입 첫 단계에서 인스타그램 아이디를 고를 수 있고, 게시와 계좌 연결 실패 시 이유를 안내합니다. |
