@@ -27,7 +27,7 @@ Codex 전체 누적 토큰량입니다. 이 값은 실시간 대시보드가 아
 <table>
   <tr>
     <th align="left">Snapshot</th>
-    <td>2026-12-04 10:00 KST</td>
+    <td>2026-12-05 10:00 KST</td>
   </tr>
   <tr>
     <th align="left">Last activity</th>
@@ -89,11 +89,11 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
 <table>
   <tr>
     <th align="left">Snapshot</th>
-    <td>2026-12-04 10:00 KST</td>
+    <td>2026-12-05 10:00 KST</td>
   </tr>
   <tr>
     <th align="left">Last activity</th>
-    <td>2026-12-04 09:55 KST</td>
+    <td>2026-12-05 09:48 KST</td>
   </tr>
   <tr>
     <th align="left">Scope</th>
@@ -101,43 +101,43 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
   </tr>
   <tr>
     <th align="left">Session files</th>
-    <td>8,333 files</td>
+    <td>8,334 files</td>
   </tr>
   <tr>
     <th align="left">Assistant messages</th>
-    <td>278,544 messages</td>
+    <td>279,206 messages</td>
   </tr>
   <tr>
     <th align="left">Cumulative total</th>
-    <td><strong>88,048,300,941 tokens</strong></td>
+    <td><strong>88,340,456,793 tokens</strong></td>
   </tr>
   <tr>
     <th align="left">Input</th>
-    <td>85,813,883 tokens</td>
+    <td>85,816,567 tokens</td>
   </tr>
   <tr>
     <th align="left">Cache creation</th>
-    <td>2,209,780,746 tokens</td>
+    <td>2,215,660,146 tokens</td>
   </tr>
   <tr>
     <th align="left">Cache read</th>
-    <td>85,315,361,408 tokens</td>
+    <td>85,600,968,693 tokens</td>
   </tr>
   <tr>
     <th align="left">Output</th>
-    <td>437,344,904 tokens</td>
+    <td>438,011,387 tokens</td>
   </tr>
   <tr>
     <th align="left">Weekly 7d</th>
-    <td>8,323,936,777 tokens</td>
+    <td>6,672,294,232 tokens</td>
   </tr>
   <tr>
     <th align="left">Monthly 30d</th>
-    <td>27,578,253,796 tokens</td>
+    <td>27,708,729,815 tokens</td>
   </tr>
   <tr>
     <th align="left">Daily avg</th>
-    <td>919,275,126 tokens/day (Monthly 30d ÷ 30)</td>
+    <td>923,624,327 tokens/day (Monthly 30d ÷ 30)</td>
   </tr>
 </table>
 
@@ -151,17 +151,17 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
   </tr>
   <tr>
     <td>대화 세션</td>
-    <td align="right">76,904,383,829</td>
-    <td align="right">5,921,518,838</td>
-    <td align="right">21,897,755,271</td>
-    <td align="right">729,925,175</td>
+    <td align="right">77,143,183,778</td>
+    <td align="right">4,768,460,521</td>
+    <td align="right">21,975,209,621</td>
+    <td align="right">732,506,987</td>
   </tr>
   <tr>
     <td>자동화 레인</td>
-    <td align="right">11,071,542,739</td>
-    <td align="right">2,402,417,939</td>
-    <td align="right">5,680,498,525</td>
-    <td align="right">189,349,950</td>
+    <td align="right">11,124,898,642</td>
+    <td align="right">1,903,833,711</td>
+    <td align="right">5,733,520,194</td>
+    <td align="right">191,117,339</td>
   </tr>
   <tr>
     <td>콘솔 API(Claude Code 키)</td>
@@ -181,7 +181,7 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
     <th align="right">Percent</th>
   </tr>
   <tr>
-    <td>88,050,000,000 tokens</td>
+    <td>88,350,000,000 tokens</td>
     <td><code>████████████████████</code></td>
     <td align="right">100.0%</td>
   </tr>
@@ -191,6 +191,8 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
 
 | Date | Version | Component | Summary |
 |---|---|---|---|
+| 2026-12-05 | [r1.56.203](releases/2026-12-05_r1.56.203_web_tab-navigation-display-fix.md) | Web | 탭을 이동할 때 화면 표시가 어색하던 문제를 바로잡았습니다. |
+| 2026-12-05 | [r1.56.202](releases/2026-12-05_r1.56.202_web_guest-list-application-upgrade.md) | Web | 게스트 리스트 신청 양식이 풍부해지고, 마감과 검토 안내가 더 정확해졌습니다. |
 | 2026-12-04 | [r1.56.201](releases/2026-12-04_r1.56.201_web_faster-discover-loading.md) | Web | 발견 화면이 더 빠르게 열리도록 불러오는 방식을 개선했습니다. |
 | 2026-12-02 | [r1.56.200](releases/2026-12-02_r1.56.200_web_refund-deadline-timezone.md) | Web | 환불 마감 시각이 공연장이 있는 지역의 시간대로 계산됩니다. |
 | 2026-12-02 | [r1.56.199](releases/2026-12-02_r1.56.199_web_settlement-payout-date-display.md) | Web | 정산 화면에서 다음 지급 예정일과 지급 보류 표시가 실제 지급 기준에 맞게 보입니다. |
@@ -576,6 +578,8 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
 
 | Date | Version | Summary |
 |---|---|---|
+| 2026-12-05 | [r1.56.203](releases/2026-12-05_r1.56.203_web_tab-navigation-display-fix.md) | 탭을 이동할 때 화면 표시가 어색하던 문제를 바로잡았습니다. |
+| 2026-12-05 | [r1.56.202](releases/2026-12-05_r1.56.202_web_guest-list-application-upgrade.md) | 게스트 리스트 신청 양식이 풍부해지고, 마감과 검토 안내가 더 정확해졌습니다. |
 | 2026-12-04 | [r1.56.201](releases/2026-12-04_r1.56.201_web_faster-discover-loading.md) | 발견 화면이 더 빠르게 열리도록 불러오는 방식을 개선했습니다. |
 | 2026-12-02 | [r1.56.200](releases/2026-12-02_r1.56.200_web_refund-deadline-timezone.md) | 환불 마감 시각이 공연장이 있는 지역의 시간대로 계산됩니다. |
 | 2026-12-02 | [r1.56.199](releases/2026-12-02_r1.56.199_web_settlement-payout-date-display.md) | 정산 화면에서 다음 지급 예정일과 지급 보류 표시가 실제 지급 기준에 맞게 보입니다. |
