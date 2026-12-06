@@ -27,7 +27,7 @@ Codex 전체 누적 토큰량입니다. 이 값은 실시간 대시보드가 아
 <table>
   <tr>
     <th align="left">Snapshot</th>
-    <td>2026-12-05 10:00 KST</td>
+    <td>2026-12-06 10:00 KST</td>
   </tr>
   <tr>
     <th align="left">Last activity</th>
@@ -89,11 +89,11 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
 <table>
   <tr>
     <th align="left">Snapshot</th>
-    <td>2026-12-05 10:00 KST</td>
+    <td>2026-12-06 10:00 KST</td>
   </tr>
   <tr>
     <th align="left">Last activity</th>
-    <td>2026-12-05 09:48 KST</td>
+    <td>2026-12-06 09:49 KST</td>
   </tr>
   <tr>
     <th align="left">Scope</th>
@@ -101,43 +101,43 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
   </tr>
   <tr>
     <th align="left">Session files</th>
-    <td>8,334 files</td>
+    <td>8,340 files</td>
   </tr>
   <tr>
     <th align="left">Assistant messages</th>
-    <td>279,206 messages</td>
+    <td>280,994 messages</td>
   </tr>
   <tr>
     <th align="left">Cumulative total</th>
-    <td><strong>88,340,456,793 tokens</strong></td>
+    <td><strong>89,077,472,557 tokens</strong></td>
   </tr>
   <tr>
     <th align="left">Input</th>
-    <td>85,816,567 tokens</td>
+    <td>85,823,985 tokens</td>
   </tr>
   <tr>
     <th align="left">Cache creation</th>
-    <td>2,215,660,146 tokens</td>
+    <td>2,227,080,887 tokens</td>
   </tr>
   <tr>
     <th align="left">Cache read</th>
-    <td>85,600,968,693 tokens</td>
+    <td>86,323,940,698 tokens</td>
   </tr>
   <tr>
     <th align="left">Output</th>
-    <td>438,011,387 tokens</td>
+    <td>440,626,987 tokens</td>
   </tr>
   <tr>
     <th align="left">Weekly 7d</th>
-    <td>6,672,294,232 tokens</td>
+    <td>6,232,776,976 tokens</td>
   </tr>
   <tr>
     <th align="left">Monthly 30d</th>
-    <td>27,708,729,815 tokens</td>
+    <td>28,256,988,380 tokens</td>
   </tr>
   <tr>
     <th align="left">Daily avg</th>
-    <td>923,624,327 tokens/day (Monthly 30d ÷ 30)</td>
+    <td>941,899,612 tokens/day (Monthly 30d ÷ 30)</td>
   </tr>
 </table>
 
@@ -151,17 +151,17 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
   </tr>
   <tr>
     <td>대화 세션</td>
-    <td align="right">77,143,183,778</td>
-    <td align="right">4,768,460,521</td>
-    <td align="right">21,975,209,621</td>
-    <td align="right">732,506,987</td>
+    <td align="right">77,726,739,238</td>
+    <td align="right">4,608,942,531</td>
+    <td align="right">22,370,251,090</td>
+    <td align="right">745,675,036</td>
   </tr>
   <tr>
     <td>자동화 레인</td>
-    <td align="right">11,124,898,642</td>
-    <td align="right">1,903,833,711</td>
-    <td align="right">5,733,520,194</td>
-    <td align="right">191,117,339</td>
+    <td align="right">11,278,358,946</td>
+    <td align="right">1,623,834,445</td>
+    <td align="right">5,886,737,290</td>
+    <td align="right">196,224,576</td>
   </tr>
   <tr>
     <td>콘솔 API(Claude Code 키)</td>
@@ -181,7 +181,7 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
     <th align="right">Percent</th>
   </tr>
   <tr>
-    <td>88,350,000,000 tokens</td>
+    <td>89,100,000,000 tokens</td>
     <td><code>████████████████████</code></td>
     <td align="right">100.0%</td>
   </tr>
@@ -191,6 +191,7 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
 
 | Date | Version | Component | Summary |
 |---|---|---|---|
+| 2026-12-06 | [r1.56.204](releases/2026-12-06_r1.56.204_web_ticket-list-stable-order.md) | Web | 티켓 목록과 결제 완료 화면에서 티켓이 항상 같은 순서로 보이도록 개선했습니다. |
 | 2026-12-05 | [r1.56.203](releases/2026-12-05_r1.56.203_web_tab-navigation-display-fix.md) | Web | 탭을 이동할 때 화면 표시가 어색하던 문제를 바로잡았습니다. |
 | 2026-12-05 | [r1.56.202](releases/2026-12-05_r1.56.202_web_guest-list-application-upgrade.md) | Web | 게스트 리스트 신청 양식이 풍부해지고, 마감과 검토 안내가 더 정확해졌습니다. |
 | 2026-12-04 | [r1.56.201](releases/2026-12-04_r1.56.201_web_faster-discover-loading.md) | Web | 발견 화면이 더 빠르게 열리도록 불러오는 방식을 개선했습니다. |
@@ -578,6 +579,7 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
 
 | Date | Version | Summary |
 |---|---|---|
+| 2026-12-06 | [r1.56.204](releases/2026-12-06_r1.56.204_web_ticket-list-stable-order.md) | 티켓 목록과 결제 완료 화면에서 티켓이 항상 같은 순서로 보이도록 개선했습니다. |
 | 2026-12-05 | [r1.56.203](releases/2026-12-05_r1.56.203_web_tab-navigation-display-fix.md) | 탭을 이동할 때 화면 표시가 어색하던 문제를 바로잡았습니다. |
 | 2026-12-05 | [r1.56.202](releases/2026-12-05_r1.56.202_web_guest-list-application-upgrade.md) | 게스트 리스트 신청 양식이 풍부해지고, 마감과 검토 안내가 더 정확해졌습니다. |
 | 2026-12-04 | [r1.56.201](releases/2026-12-04_r1.56.201_web_faster-discover-loading.md) | 발견 화면이 더 빠르게 열리도록 불러오는 방식을 개선했습니다. |
