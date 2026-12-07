@@ -27,7 +27,7 @@ Codex 전체 누적 토큰량입니다. 이 값은 실시간 대시보드가 아
 <table>
   <tr>
     <th align="left">Snapshot</th>
-    <td>2026-12-06 10:00 KST</td>
+    <td>2026-12-07 10:00 KST</td>
   </tr>
   <tr>
     <th align="left">Last activity</th>
@@ -89,11 +89,11 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
 <table>
   <tr>
     <th align="left">Snapshot</th>
-    <td>2026-12-06 10:00 KST</td>
+    <td>2026-12-07 10:00 KST</td>
   </tr>
   <tr>
     <th align="left">Last activity</th>
-    <td>2026-12-06 09:49 KST</td>
+    <td>2026-12-07 09:49 KST</td>
   </tr>
   <tr>
     <th align="left">Scope</th>
@@ -101,43 +101,43 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
   </tr>
   <tr>
     <th align="left">Session files</th>
-    <td>8,340 files</td>
+    <td>8,362 files</td>
   </tr>
   <tr>
     <th align="left">Assistant messages</th>
-    <td>280,994 messages</td>
+    <td>283,167 messages</td>
   </tr>
   <tr>
     <th align="left">Cumulative total</th>
-    <td><strong>89,077,472,557 tokens</strong></td>
+    <td><strong>89,876,961,061 tokens</strong></td>
   </tr>
   <tr>
     <th align="left">Input</th>
-    <td>85,823,985 tokens</td>
+    <td>85,831,811 tokens</td>
   </tr>
   <tr>
     <th align="left">Cache creation</th>
-    <td>2,227,080,887 tokens</td>
+    <td>2,244,740,381 tokens</td>
   </tr>
   <tr>
     <th align="left">Cache read</th>
-    <td>86,323,940,698 tokens</td>
+    <td>87,102,611,282 tokens</td>
   </tr>
   <tr>
     <th align="left">Output</th>
-    <td>440,626,987 tokens</td>
+    <td>443,777,587 tokens</td>
   </tr>
   <tr>
     <th align="left">Weekly 7d</th>
-    <td>6,232,776,976 tokens</td>
+    <td>5,969,893,012 tokens</td>
   </tr>
   <tr>
     <th align="left">Monthly 30d</th>
-    <td>28,256,988,380 tokens</td>
+    <td>28,647,104,617 tokens</td>
   </tr>
   <tr>
     <th align="left">Daily avg</th>
-    <td>941,899,612 tokens/day (Monthly 30d ÷ 30)</td>
+    <td>954,903,487 tokens/day (Monthly 30d ÷ 30)</td>
   </tr>
 </table>
 
@@ -151,17 +151,17 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
   </tr>
   <tr>
     <td>대화 세션</td>
-    <td align="right">77,726,739,238</td>
-    <td align="right">4,608,942,531</td>
-    <td align="right">22,370,251,090</td>
-    <td align="right">745,675,036</td>
+    <td align="right">78,369,611,882</td>
+    <td align="right">4,574,111,084</td>
+    <td align="right">22,622,972,454</td>
+    <td align="right">754,099,081</td>
   </tr>
   <tr>
     <td>자동화 레인</td>
-    <td align="right">11,278,358,946</td>
-    <td align="right">1,623,834,445</td>
-    <td align="right">5,886,737,290</td>
-    <td align="right">196,224,576</td>
+    <td align="right">11,434,974,806</td>
+    <td align="right">1,395,781,928</td>
+    <td align="right">6,024,132,163</td>
+    <td align="right">200,804,405</td>
   </tr>
   <tr>
     <td>콘솔 API(Claude Code 키)</td>
@@ -181,7 +181,7 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
     <th align="right">Percent</th>
   </tr>
   <tr>
-    <td>89,100,000,000 tokens</td>
+    <td>89,900,000,000 tokens</td>
     <td><code>████████████████████</code></td>
     <td align="right">100.0%</td>
   </tr>
@@ -191,6 +191,7 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
 
 | Date | Version | Component | Summary |
 |---|---|---|---|
+| 2026-12-07 | [3.0.7 (27)](releases/2026-12-07_3.0.7-27_android_android-live-broadcast-microphone.md) | Android | 안드로이드 앱에서 라이브 송출 시 마이크를 사용할 수 있도록 준비했습니다. |
 | 2026-12-06 | [r1.56.204](releases/2026-12-06_r1.56.204_web_ticket-list-stable-order.md) | Web | 티켓 목록과 결제 완료 화면에서 티켓이 항상 같은 순서로 보이도록 개선했습니다. |
 | 2026-12-05 | [r1.56.203](releases/2026-12-05_r1.56.203_web_tab-navigation-display-fix.md) | Web | 탭을 이동할 때 화면 표시가 어색하던 문제를 바로잡았습니다. |
 | 2026-12-05 | [r1.56.202](releases/2026-12-05_r1.56.202_web_guest-list-application-upgrade.md) | Web | 게스트 리스트 신청 양식이 풍부해지고, 마감과 검토 안내가 더 정확해졌습니다. |
@@ -567,6 +568,7 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
 
 | Date | Version | Summary |
 |---|---|---|
+| 2026-12-07 | [3.0.7 (27)](releases/2026-12-07_3.0.7-27_android_android-live-broadcast-microphone.md) | 안드로이드 앱에서 라이브 송출 시 마이크를 사용할 수 있도록 준비했습니다. |
 | 2026-10-26 | [3.0.7 (25)](releases/2026-10-26_3.0.7-25_android_android-3-0-7-new-address.md) | 안드로이드 앱이 새 접속 환경으로 연결되도록 업데이트했습니다. |
 | 2026-10-24 | [3.0.7 (25)](releases/2026-10-24_3.0.7-25_android_android-app-misfy-links.md) | app.misfy.ai 주소의 링크를 안드로이드 앱에서 바로 열 수 있습니다. |
 | 2026-10-20 | [3.0.7 (25)](releases/2026-10-20_3.0.7-25_android_android-new-address-rollout.md) | 안드로이드 앱이 새 서비스 주소로 접속하도록 업데이트되었습니다. |
