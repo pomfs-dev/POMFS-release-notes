@@ -27,7 +27,7 @@ Codex 전체 누적 토큰량입니다. 이 값은 실시간 대시보드가 아
 <table>
   <tr>
     <th align="left">Snapshot</th>
-    <td>2026-12-10 10:00 KST</td>
+    <td>2026-12-11 10:00 KST</td>
   </tr>
   <tr>
     <th align="left">Last activity</th>
@@ -89,11 +89,11 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
 <table>
   <tr>
     <th align="left">Snapshot</th>
-    <td>2026-12-10 10:00 KST</td>
+    <td>2026-12-11 10:00 KST</td>
   </tr>
   <tr>
     <th align="left">Last activity</th>
-    <td>2026-12-10 09:53 KST</td>
+    <td>2026-12-11 09:20 KST</td>
   </tr>
   <tr>
     <th align="left">Scope</th>
@@ -105,39 +105,39 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
   </tr>
   <tr>
     <th align="left">Assistant messages</th>
-    <td>285,671 messages</td>
+    <td>286,741 messages</td>
   </tr>
   <tr>
     <th align="left">Cumulative total</th>
-    <td><strong>90,972,315,875 tokens</strong></td>
+    <td><strong>91,607,634,941 tokens</strong></td>
   </tr>
   <tr>
     <th align="left">Input</th>
-    <td>85,839,919 tokens</td>
+    <td>85,845,341 tokens</td>
   </tr>
   <tr>
     <th align="left">Cache creation</th>
-    <td>2,253,302,589 tokens</td>
+    <td>2,261,439,818 tokens</td>
   </tr>
   <tr>
     <th align="left">Cache read</th>
-    <td>88,187,566,545 tokens</td>
+    <td>88,812,472,135 tokens</td>
   </tr>
   <tr>
     <th align="left">Output</th>
-    <td>445,606,822 tokens</td>
+    <td>447,877,647 tokens</td>
   </tr>
   <tr>
     <th align="left">Weekly 7d</th>
-    <td>4,232,837,809 tokens</td>
+    <td>3,558,990,723 tokens</td>
   </tr>
   <tr>
     <th align="left">Monthly 30d</th>
-    <td>27,642,834,464 tokens</td>
+    <td>28,016,196,403 tokens</td>
   </tr>
   <tr>
     <th align="left">Daily avg</th>
-    <td>921,427,815 tokens/day (Monthly 30d ÷ 30)</td>
+    <td>933,873,213 tokens/day (Monthly 30d ÷ 30)</td>
   </tr>
 </table>
 
@@ -151,17 +151,17 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
   </tr>
   <tr>
     <td>대화 세션</td>
-    <td align="right">79,381,664,164</td>
-    <td align="right">3,626,318,128</td>
-    <td align="right">21,902,221,815</td>
-    <td align="right">730,074,060</td>
+    <td align="right">79,840,058,095</td>
+    <td align="right">2,935,330,989</td>
+    <td align="right">22,141,217,707</td>
+    <td align="right">738,040,590</td>
   </tr>
   <tr>
     <td>자동화 레인</td>
-    <td align="right">11,518,277,338</td>
-    <td align="right">606,519,681</td>
-    <td align="right">5,740,612,649</td>
-    <td align="right">191,353,754</td>
+    <td align="right">11,695,202,473</td>
+    <td align="right">623,659,734</td>
+    <td align="right">5,874,978,696</td>
+    <td align="right">195,832,623</td>
   </tr>
   <tr>
     <td>콘솔 API(Claude Code 키)</td>
@@ -181,7 +181,7 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
     <th align="right">Percent</th>
   </tr>
   <tr>
-    <td>91,000,000,000 tokens</td>
+    <td>91,650,000,000 tokens</td>
     <td><code>████████████████████</code></td>
     <td align="right">100.0%</td>
   </tr>
@@ -191,6 +191,7 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
 
 | Date | Version | Component | Summary |
 |---|---|---|---|
+| 2026-12-11 | [r1.56.205](releases/2026-12-11_r1.56.205_web_instagram-connect-app-return.md) | Web | 인스타그램 계정을 연동한 뒤 MiSFY 앱으로 돌아오는 과정을 더 안정적으로 개선했습니다. |
 | 2026-12-07 | [3.0.7 (27)](releases/2026-12-07_3.0.7-27_android_android-live-broadcast-microphone.md) | Android | 안드로이드 앱에서 라이브 송출 시 마이크를 사용할 수 있도록 준비했습니다. |
 | 2026-12-06 | [r1.56.204](releases/2026-12-06_r1.56.204_web_ticket-list-stable-order.md) | Web | 티켓 목록과 결제 완료 화면에서 티켓이 항상 같은 순서로 보이도록 개선했습니다. |
 | 2026-12-05 | [r1.56.203](releases/2026-12-05_r1.56.203_web_tab-navigation-display-fix.md) | Web | 탭을 이동할 때 화면 표시가 어색하던 문제를 바로잡았습니다. |
@@ -581,6 +582,7 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
 
 | Date | Version | Summary |
 |---|---|---|
+| 2026-12-11 | [r1.56.205](releases/2026-12-11_r1.56.205_web_instagram-connect-app-return.md) | 인스타그램 계정을 연동한 뒤 MiSFY 앱으로 돌아오는 과정을 더 안정적으로 개선했습니다. |
 | 2026-12-06 | [r1.56.204](releases/2026-12-06_r1.56.204_web_ticket-list-stable-order.md) | 티켓 목록과 결제 완료 화면에서 티켓이 항상 같은 순서로 보이도록 개선했습니다. |
 | 2026-12-05 | [r1.56.203](releases/2026-12-05_r1.56.203_web_tab-navigation-display-fix.md) | 탭을 이동할 때 화면 표시가 어색하던 문제를 바로잡았습니다. |
 | 2026-12-05 | [r1.56.202](releases/2026-12-05_r1.56.202_web_guest-list-application-upgrade.md) | 게스트 리스트 신청 양식이 풍부해지고, 마감과 검토 안내가 더 정확해졌습니다. |
