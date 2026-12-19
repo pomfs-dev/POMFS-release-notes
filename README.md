@@ -27,7 +27,7 @@ Codex 전체 누적 토큰량입니다. 이 값은 실시간 대시보드가 아
 <table>
   <tr>
     <th align="left">Snapshot</th>
-    <td>2026-12-18 10:00 KST</td>
+    <td>2026-12-19 10:00 KST</td>
   </tr>
   <tr>
     <th align="left">Last activity</th>
@@ -89,11 +89,11 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
 <table>
   <tr>
     <th align="left">Snapshot</th>
-    <td>2026-12-18 10:00 KST</td>
+    <td>2026-12-19 10:00 KST</td>
   </tr>
   <tr>
     <th align="left">Last activity</th>
-    <td>2026-12-18 09:47 KST</td>
+    <td>2026-12-19 09:48 KST</td>
   </tr>
   <tr>
     <th align="left">Scope</th>
@@ -101,43 +101,43 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
   </tr>
   <tr>
     <th align="left">Session files</th>
-    <td>8,378 files</td>
+    <td>8,379 files</td>
   </tr>
   <tr>
     <th align="left">Assistant messages</th>
-    <td>291,956 messages</td>
+    <td>292,806 messages</td>
   </tr>
   <tr>
     <th align="left">Cumulative total</th>
-    <td><strong>93,860,227,339 tokens</strong></td>
+    <td><strong>94,250,871,859 tokens</strong></td>
   </tr>
   <tr>
     <th align="left">Input</th>
-    <td>85,862,591 tokens</td>
+    <td>85,865,519 tokens</td>
   </tr>
   <tr>
     <th align="left">Cache creation</th>
-    <td>2,292,054,028 tokens</td>
+    <td>2,297,425,583 tokens</td>
   </tr>
   <tr>
     <th align="left">Cache read</th>
-    <td>91,030,129,314 tokens</td>
+    <td>91,414,527,813 tokens</td>
   </tr>
   <tr>
     <th align="left">Output</th>
-    <td>452,181,406 tokens</td>
+    <td>453,052,944 tokens</td>
   </tr>
   <tr>
     <th align="left">Weekly 7d</th>
-    <td>2,252,422,796 tokens</td>
+    <td>2,385,326,372 tokens</td>
   </tr>
   <tr>
     <th align="left">Monthly 30d</th>
-    <td>22,920,654,416 tokens</td>
+    <td>22,154,441,052 tokens</td>
   </tr>
   <tr>
     <th align="left">Daily avg</th>
-    <td>764,021,813 tokens/day (Monthly 30d ÷ 30)</td>
+    <td>738,481,368 tokens/day (Monthly 30d ÷ 30)</td>
   </tr>
 </table>
 
@@ -151,17 +151,17 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
   </tr>
   <tr>
     <td>대화 세션</td>
-    <td align="right">81,873,421,564</td>
-    <td align="right">2,033,193,867</td>
-    <td align="right">18,426,482,180</td>
-    <td align="right">614,216,072</td>
+    <td align="right">82,221,244,673</td>
+    <td align="right">2,138,179,723</td>
+    <td align="right">17,941,697,490</td>
+    <td align="right">598,056,583</td>
   </tr>
   <tr>
     <td>자동화 레인</td>
-    <td align="right">11,914,431,402</td>
-    <td align="right">219,228,929</td>
-    <td align="right">4,494,172,236</td>
-    <td align="right">149,805,741</td>
+    <td align="right">11,957,252,813</td>
+    <td align="right">247,146,649</td>
+    <td align="right">4,212,743,562</td>
+    <td align="right">140,424,785</td>
   </tr>
   <tr>
     <td>콘솔 API(Claude Code 키)</td>
@@ -181,9 +181,9 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
     <th align="right">Percent</th>
   </tr>
   <tr>
-    <td>93,900,000,000 tokens</td>
+    <td>94,300,000,000 tokens</td>
     <td><code>████████████████████</code></td>
-    <td align="right">100.0%</td>
+    <td align="right">99.9%</td>
   </tr>
 </table>
 
@@ -191,6 +191,9 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
 
 | Date | Version | Component | Summary |
 |---|---|---|---|
+| 2026-12-19 | [r1.56.208](releases/2026-12-19_r1.56.208_web_show-cancel-refund-safeguards.md) | Web | 공연 취소와 회원 탈퇴 상황에서 환불이 더 정확하게 처리되도록 보강했습니다. |
+| 2026-12-19 | [r1.56.207](releases/2026-12-19_r1.56.207_web_instagram-connect-button-fix.md) | Web | 인스타그램 연결 중 다른 앱으로 나갔다 돌아오면 연결 버튼이 눌리지 않던 문제를 해결했습니다. |
+| 2026-12-19 | [r1.56.206](releases/2026-12-19_r1.56.206_web_artist-invite-benefits-and-links.md) | Web | 아티스트가 지인을 초대하고 혜택을 받을 수 있도록 초대 화면과 공유 링크가 개선되었습니다. |
 | 2026-12-11 | [r1.56.205](releases/2026-12-11_r1.56.205_web_instagram-connect-app-return.md) | Web | 인스타그램 계정을 연동한 뒤 MiSFY 앱으로 돌아오는 과정을 더 안정적으로 개선했습니다. |
 | 2026-12-07 | [3.0.7 (27)](releases/2026-12-07_3.0.7-27_android_android-live-broadcast-microphone.md) | Android | 안드로이드 앱에서 라이브 송출 시 마이크를 사용할 수 있도록 준비했습니다. |
 | 2026-12-06 | [r1.56.204](releases/2026-12-06_r1.56.204_web_ticket-list-stable-order.md) | Web | 티켓 목록과 결제 완료 화면에서 티켓이 항상 같은 순서로 보이도록 개선했습니다. |
@@ -582,6 +585,9 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
 
 | Date | Version | Summary |
 |---|---|---|
+| 2026-12-19 | [r1.56.208](releases/2026-12-19_r1.56.208_web_show-cancel-refund-safeguards.md) | 공연 취소와 회원 탈퇴 상황에서 환불이 더 정확하게 처리되도록 보강했습니다. |
+| 2026-12-19 | [r1.56.207](releases/2026-12-19_r1.56.207_web_instagram-connect-button-fix.md) | 인스타그램 연결 중 다른 앱으로 나갔다 돌아오면 연결 버튼이 눌리지 않던 문제를 해결했습니다. |
+| 2026-12-19 | [r1.56.206](releases/2026-12-19_r1.56.206_web_artist-invite-benefits-and-links.md) | 아티스트가 지인을 초대하고 혜택을 받을 수 있도록 초대 화면과 공유 링크가 개선되었습니다. |
 | 2026-12-11 | [r1.56.205](releases/2026-12-11_r1.56.205_web_instagram-connect-app-return.md) | 인스타그램 계정을 연동한 뒤 MiSFY 앱으로 돌아오는 과정을 더 안정적으로 개선했습니다. |
 | 2026-12-06 | [r1.56.204](releases/2026-12-06_r1.56.204_web_ticket-list-stable-order.md) | 티켓 목록과 결제 완료 화면에서 티켓이 항상 같은 순서로 보이도록 개선했습니다. |
 | 2026-12-05 | [r1.56.203](releases/2026-12-05_r1.56.203_web_tab-navigation-display-fix.md) | 탭을 이동할 때 화면 표시가 어색하던 문제를 바로잡았습니다. |
