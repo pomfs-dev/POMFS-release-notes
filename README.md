@@ -27,7 +27,7 @@ Codex 전체 누적 토큰량입니다. 이 값은 실시간 대시보드가 아
 <table>
   <tr>
     <th align="left">Snapshot</th>
-    <td>2026-12-19 10:00 KST</td>
+    <td>2026-12-20 10:00 KST</td>
   </tr>
   <tr>
     <th align="left">Last activity</th>
@@ -89,11 +89,11 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
 <table>
   <tr>
     <th align="left">Snapshot</th>
-    <td>2026-12-19 10:00 KST</td>
+    <td>2026-12-20 10:00 KST</td>
   </tr>
   <tr>
     <th align="left">Last activity</th>
-    <td>2026-12-19 09:48 KST</td>
+    <td>2026-12-20 09:47 KST</td>
   </tr>
   <tr>
     <th align="left">Scope</th>
@@ -101,43 +101,43 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
   </tr>
   <tr>
     <th align="left">Session files</th>
-    <td>8,379 files</td>
+    <td>8,380 files</td>
   </tr>
   <tr>
     <th align="left">Assistant messages</th>
-    <td>292,806 messages</td>
+    <td>293,435 messages</td>
   </tr>
   <tr>
     <th align="left">Cumulative total</th>
-    <td><strong>94,250,871,859 tokens</strong></td>
+    <td><strong>94,582,615,594 tokens</strong></td>
   </tr>
   <tr>
     <th align="left">Input</th>
-    <td>85,865,519 tokens</td>
+    <td>85,867,373 tokens</td>
   </tr>
   <tr>
     <th align="left">Cache creation</th>
-    <td>2,297,425,583 tokens</td>
+    <td>2,299,694,192 tokens</td>
   </tr>
   <tr>
     <th align="left">Cache read</th>
-    <td>91,414,527,813 tokens</td>
+    <td>91,743,676,834 tokens</td>
   </tr>
   <tr>
     <th align="left">Output</th>
-    <td>453,052,944 tokens</td>
+    <td>453,377,195 tokens</td>
   </tr>
   <tr>
     <th align="left">Weekly 7d</th>
-    <td>2,385,326,372 tokens</td>
+    <td>2,428,814,052 tokens</td>
   </tr>
   <tr>
     <th align="left">Monthly 30d</th>
-    <td>22,154,441,052 tokens</td>
+    <td>21,662,408,653 tokens</td>
   </tr>
   <tr>
     <th align="left">Daily avg</th>
-    <td>738,481,368 tokens/day (Monthly 30d ÷ 30)</td>
+    <td>722,080,288 tokens/day (Monthly 30d ÷ 30)</td>
   </tr>
 </table>
 
@@ -151,17 +151,17 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
   </tr>
   <tr>
     <td>대화 세션</td>
-    <td align="right">82,221,244,673</td>
-    <td align="right">2,138,179,723</td>
-    <td align="right">17,941,697,490</td>
-    <td align="right">598,056,583</td>
+    <td align="right">82,544,828,430</td>
+    <td align="right">2,178,417,233</td>
+    <td align="right">17,669,529,274</td>
+    <td align="right">588,984,309</td>
   </tr>
   <tr>
     <td>자동화 레인</td>
-    <td align="right">11,957,252,813</td>
-    <td align="right">247,146,649</td>
-    <td align="right">4,212,743,562</td>
-    <td align="right">140,424,785</td>
+    <td align="right">11,965,412,791</td>
+    <td align="right">250,396,819</td>
+    <td align="right">3,992,879,379</td>
+    <td align="right">133,095,979</td>
   </tr>
   <tr>
     <td>콘솔 API(Claude Code 키)</td>
@@ -181,9 +181,9 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
     <th align="right">Percent</th>
   </tr>
   <tr>
-    <td>94,300,000,000 tokens</td>
+    <td>94,600,000,000 tokens</td>
     <td><code>████████████████████</code></td>
-    <td align="right">99.9%</td>
+    <td align="right">100.0%</td>
   </tr>
 </table>
 
