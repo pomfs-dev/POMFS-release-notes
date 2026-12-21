@@ -27,7 +27,7 @@ Codex 전체 누적 토큰량입니다. 이 값은 실시간 대시보드가 아
 <table>
   <tr>
     <th align="left">Snapshot</th>
-    <td>2026-12-20 10:00 KST</td>
+    <td>2026-12-21 10:00 KST</td>
   </tr>
   <tr>
     <th align="left">Last activity</th>
@@ -89,11 +89,11 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
 <table>
   <tr>
     <th align="left">Snapshot</th>
-    <td>2026-12-20 10:00 KST</td>
+    <td>2026-12-21 10:00 KST</td>
   </tr>
   <tr>
     <th align="left">Last activity</th>
-    <td>2026-12-20 09:47 KST</td>
+    <td>2026-12-21 09:47 KST</td>
   </tr>
   <tr>
     <th align="left">Scope</th>
@@ -105,39 +105,39 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
   </tr>
   <tr>
     <th align="left">Assistant messages</th>
-    <td>293,435 messages</td>
+    <td>294,133 messages</td>
   </tr>
   <tr>
     <th align="left">Cumulative total</th>
-    <td><strong>94,582,615,594 tokens</strong></td>
+    <td><strong>94,778,198,421 tokens</strong></td>
   </tr>
   <tr>
     <th align="left">Input</th>
-    <td>85,867,373 tokens</td>
+    <td>85,869,325 tokens</td>
   </tr>
   <tr>
     <th align="left">Cache creation</th>
-    <td>2,299,694,192 tokens</td>
+    <td>2,302,424,207 tokens</td>
   </tr>
   <tr>
     <th align="left">Cache read</th>
-    <td>91,743,676,834 tokens</td>
+    <td>91,936,239,380 tokens</td>
   </tr>
   <tr>
     <th align="left">Output</th>
-    <td>453,377,195 tokens</td>
+    <td>453,665,509 tokens</td>
   </tr>
   <tr>
     <th align="left">Weekly 7d</th>
-    <td>2,428,814,052 tokens</td>
+    <td>2,391,061,181 tokens</td>
   </tr>
   <tr>
     <th align="left">Monthly 30d</th>
-    <td>21,662,408,653 tokens</td>
+    <td>21,387,321,707 tokens</td>
   </tr>
   <tr>
     <th align="left">Daily avg</th>
-    <td>722,080,288 tokens/day (Monthly 30d ÷ 30)</td>
+    <td>712,910,723 tokens/day (Monthly 30d ÷ 30)</td>
   </tr>
 </table>
 
@@ -151,17 +151,17 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
   </tr>
   <tr>
     <td>대화 세션</td>
-    <td align="right">82,544,828,430</td>
-    <td align="right">2,178,417,233</td>
-    <td align="right">17,669,529,274</td>
-    <td align="right">588,984,309</td>
+    <td align="right">82,735,995,662</td>
+    <td align="right">2,137,776,845</td>
+    <td align="right">17,428,318,365</td>
+    <td align="right">580,943,945</td>
   </tr>
   <tr>
     <td>자동화 레인</td>
-    <td align="right">11,965,412,791</td>
-    <td align="right">250,396,819</td>
-    <td align="right">3,992,879,379</td>
-    <td align="right">133,095,979</td>
+    <td align="right">11,969,828,386</td>
+    <td align="right">253,284,336</td>
+    <td align="right">3,959,003,342</td>
+    <td align="right">131,966,778</td>
   </tr>
   <tr>
     <td>콘솔 API(Claude Code 키)</td>
@@ -181,7 +181,7 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
     <th align="right">Percent</th>
   </tr>
   <tr>
-    <td>94,600,000,000 tokens</td>
+    <td>94,800,000,000 tokens</td>
     <td><code>████████████████████</code></td>
     <td align="right">100.0%</td>
   </tr>
@@ -191,6 +191,7 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
 
 | Date | Version | Component | Summary |
 |---|---|---|---|
+| 2026-12-21 | [r1.56.209](releases/2026-12-21_r1.56.209_web_invitation-code-regeneration-blocked.md) | Web | 이미 발급된 초대 코드를 새로 받는 기능이 제한되어, 초대 코드가 한 번 발급된 뒤에는 바뀌지 않습니다. |
 | 2026-12-19 | [r1.56.208](releases/2026-12-19_r1.56.208_web_show-cancel-refund-safeguards.md) | Web | 공연 취소와 회원 탈퇴 상황에서 환불이 더 정확하게 처리되도록 보강했습니다. |
 | 2026-12-19 | [r1.56.207](releases/2026-12-19_r1.56.207_web_instagram-connect-button-fix.md) | Web | 인스타그램 연결 중 다른 앱으로 나갔다 돌아오면 연결 버튼이 눌리지 않던 문제를 해결했습니다. |
 | 2026-12-19 | [r1.56.206](releases/2026-12-19_r1.56.206_web_artist-invite-benefits-and-links.md) | Web | 아티스트가 지인을 초대하고 혜택을 받을 수 있도록 초대 화면과 공유 링크가 개선되었습니다. |
@@ -585,6 +586,7 @@ Claude Code 전체 누적 토큰량입니다. 이 값은 Claude Code session log
 
 | Date | Version | Summary |
 |---|---|---|
+| 2026-12-21 | [r1.56.209](releases/2026-12-21_r1.56.209_web_invitation-code-regeneration-blocked.md) | 이미 발급된 초대 코드를 새로 받는 기능이 제한되어, 초대 코드가 한 번 발급된 뒤에는 바뀌지 않습니다. |
 | 2026-12-19 | [r1.56.208](releases/2026-12-19_r1.56.208_web_show-cancel-refund-safeguards.md) | 공연 취소와 회원 탈퇴 상황에서 환불이 더 정확하게 처리되도록 보강했습니다. |
 | 2026-12-19 | [r1.56.207](releases/2026-12-19_r1.56.207_web_instagram-connect-button-fix.md) | 인스타그램 연결 중 다른 앱으로 나갔다 돌아오면 연결 버튼이 눌리지 않던 문제를 해결했습니다. |
 | 2026-12-19 | [r1.56.206](releases/2026-12-19_r1.56.206_web_artist-invite-benefits-and-links.md) | 아티스트가 지인을 초대하고 혜택을 받을 수 있도록 초대 화면과 공유 링크가 개선되었습니다. |
